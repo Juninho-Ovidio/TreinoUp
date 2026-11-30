@@ -2,6 +2,8 @@
 
 Aplicativo de acompanhamento nutricional e fitness: diário alimentar, macros, água, peso, medidas, receitas, treinos e gasto calórico. PWA mobile-first (instala na tela inicial do celular), com modo claro e escuro.
 
+[Abrir o aplicativo publicado](https://treinoup.vercel.app)
+
 **Stack:** Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Supabase (PostgreSQL, Auth, Storage, RLS) · Open Food Facts · Vitest.
 
 ---
